@@ -1,0 +1,27 @@
+{
+  "name": "ワスレモノ｜忘れ物と、本人と立てる作戦",
+  "short_name": "ワスレモノ",
+  "description": "記録：名前→忘れた物（教科書・ノート・体操服・提出物・宿題・その他／教科つき）→ どうしたか（借りた・連絡した・後日持ってきた）。一人ずつのページ：忘れた物ランキング、曜日の傾向（時間割と合わせて「水曜の体育」のように）、最後に忘れてからの",
+  "id": "/wasuremono/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
